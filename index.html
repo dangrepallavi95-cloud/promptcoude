@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SmartAI Cloud</title>
+    <meta
+      name="description"
+      content="Telegram-first cloud infrastructure for Indian developers with UPI and crypto payments."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="ambient-grid" aria-hidden="true"></div>
+      <section id="landing" class="view view-active">
+        <nav class="landing-nav">
+          <a class="brand" href="#landing" aria-label="SmartAI Cloud home">
+            <span class="brand-mark">S</span>
+            <span>SmartAI <b>Cloud</b></span>
+          </a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+          <div class="nav-links" id="navLinks">
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#regions">Regions</a>
+            <a href="#telegram">Docs</a>
+          </div>
+          <div class="nav-actions">
+            <button class="btn ghost" data-route="dashboard">Sign In</button>
+            <button class="btn primary" data-route="dashboard">Start Free</button>
+          </div>
+        </nav>
+
+        <header class="hero">
+          <div class="hero-copy">
+            <div class="live-badge"><span></span> Live in Mumbai · Delhi · Bangalore</div>
+            <h1>Cloud infra.<br /><strong>Via Telegram.</strong></h1>
+            <p>
+              Deploy servers by sending a message. Pay with UPI or crypto. No credit card.
+              No complexity.
+            </p>
+            <div class="hero-actions">
+              <button class="btn primary large" data-route="dashboard">Deploy your first VM free</button>
+              <a class="btn ghost large" href="#pricing">View pricing</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="SmartAI Cloud deployment preview">
+            <div class="network-map">
+              <span class="node node-a"></span>
+              <span class="node node-b"></span>
+              <span class="node node-c"></span>
+              <span class="node node-d"></span>
+              <span class="line line-a"></span>
+              <span class="line line-b"></span>
+              <span class="line line-c"></span>
+            </div>
+            <div class="terminal">
+              <div class="terminal-title">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span>Telegram · @SmartAICloudBot</span>
+              </div>
+              <div class="terminal-body" id="terminalBody"></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="stats-bar">
+          <div><strong>INR 0.0012</strong><span>per second billing</span></div>
+          <div><strong>&lt;30s</strong><span>VM boot time</span></div>
+          <div><strong>UPI+</strong><span>crypto payments</span></div>
+          <div><strong>0</strong><span>credit card required</span></div>
+        </section>
+
+        <main>
+          <section id="features" class="section">
+            <div class="section-head">
+              <span class="eyebrow">// Features</span>
+              <h2>Built for devs who hate friction</h2>
+              <p>Everything a cloud provider should have, delivered through Telegram.</p>
+            </div>
+            <div class="feature-grid">
+              <article class="card feature"><i>MSG</i><h3>Telegram-first UX</h3><p>Deploy, monitor, and destroy VMs with natural language. No forms. Just chat.</p></article>
+              <article class="card feature"><i>UPI</i><h3>UPI Payments</h3><p>Top up via GPay, PhonePe, Paytm, or BHIM with instant wallet credits.</p></article>
+              <article class="card feature"><i>XDC</i><h3>Crypto Billing</h3><p>Pay with XDC, USDT, USDC, or DAI with automatic on-chain verification.</p></article>
+              <article class="card feature"><i>SEC</i><h3>Pay-per-second</h3><p>Billing stops the moment you destroy your VM. No hourly rounding.</p></article>
+              <article class="card feature"><i>IND</i><h3>India-first regions</h3><p>Mumbai, Delhi, and Bangalore regions keep latency low for Indian apps.</p></article>
+              <article class="card feature"><i>SSH</i><h3>Instant SSH access</h3><p>Get your SSH key and public IP the moment the VM comes online.</p></article>
+            </div>
+          </section>
+
+          <section id="pricing" class="section">
+            <div class="section-head">
+              <span class="eyebrow">// Pricing</span>
+              <h2>Simple. Per-second.</h2>
+              <p>Top up credits, use what you need, and skip monthly minimums.</p>
+            </div>
+            <div class="pricing-grid">
+              <article class="card price-card">
+                <h3>Starter</h3><strong>INR 0.0006/s</strong><p>2vCPU · 4GB · 50GB</p>
+                <ul><li>1TB bandwidth</li><li>UPI and crypto</li><li>SSH included</li></ul>
+                <button class="btn ghost" data-route="dashboard">Get started</button>
+              </article>
+              <article class="card price-card popular">
+                <span class="popular-badge">MOST POPULAR</span>
+                <h3>Pro</h3><strong>INR 0.0012/s</strong><p>4vCPU · 8GB · 100GB</p>
+                <ul><li>3TB bandwidth</li><li>UPI and crypto</li><li>Fast India regions</li></ul>
+                <button class="btn primary" data-route="dashboard">Deploy now</button>
+              </article>
+              <article class="card price-card">
+                <h3>Power</h3><strong>INR 0.0024/s</strong><p>8vCPU · 16GB · 200GB</p>
+                <ul><li>5TB bandwidth</li><li>Priority support</li><li>Production scale</li></ul>
+                <button class="btn ghost" data-route="dashboard">Get started</button>
+              </article>
+            </div>
+          </section>
+
+          <section id="regions" class="section payment-rail">
+            <article class="card payment-card">
+              <i class="upi">UPI</i>
+              <h3>Pay in Indian Rupees</h3>
+              <p>Top up your SmartAI Cloud wallet using any UPI app. Credits are added instantly.</p>
+              <div class="pill-row"><span>GPay</span><span>PhonePe</span><span>Paytm</span><span>BHIM</span><span>Any UPI</span></div>
+            </article>
+            <article class="card payment-card">
+              <i class="crypto">CRYPTO</i>
+              <h3>Pay in Crypto</h3>
+              <p>Send XDC, USDT, or stablecoins. On-chain payments verify automatically.</p>
+              <div class="pill-row"><span>XDC</span><span>USDT</span><span>USDC</span><span>DAI</span></div>
+            </article>
+          </section>
+
+          <section id="telegram" class="telegram-cta">
+            <span class="send-icon">TG</span>
+            <h2>Start in 30 seconds.</h2>
+            <p>Message @SmartAICloudBot on Telegram. Deploy your first VM. Free credits included.</p>
+            <div class="hero-actions">
+              <button class="btn primary large">Open Telegram Bot</button>
+              <button class="btn ghost large" data-route="dashboard">Go to Dashboard</button>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+          <span>SmartAI Cloud</span>
+          <span>© 2026 SmartAI Cloud · Built in India</span>
+          <nav><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Docs</a><a href="#">Status</a></nav>
+        </footer>
+      </section>
+
+      <section id="dashboard" class="view dashboard-view">
+        <aside class="sidebar" id="sidebar">
+          <a class="brand sidebar-brand" href="#landing" data-route="landing">
+            <span class="brand-mark">S</span><span>SmartAI <b>Cloud</b></span>
+          </a>
+          <div class="nav-groups" id="dashboardNav"></div>
+          <div class="user-card">
+            <span>H</span>
+            <div><strong>Harsh G.</strong><small>harshg@gmail.com</small></div>
+          </div>
+        </aside>
+        <div class="main-area">
+          <header class="dashboard-header">
+            <button class="icon-btn mobile-only" id="sidebarToggle">Menu</button>
+            <div>
+              <h2 id="pageTitle">Instances</h2>
+              <p id="pageSubtitle">Compute · live resources</p>
+            </div>
+            <div class="header-actions">
+              <button class="icon-btn" data-route="landing">Home</button>
+              <button class="icon-btn dot">Alerts</button>
+              <button class="icon-btn" data-section="settings">Settings</button>
+            </div>
+          </header>
+          <main class="dashboard-content" id="dashboardContent"></main>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">Close</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
